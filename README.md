@@ -1,16 +1,27 @@
-## Hi there 👋
+[![Rawan Abu Rezeq — Intelligent Systems and Computer Engineering](assets/banner.svg)](https://rawan-rezeq.github.io/RAWAN-REZEQ/)
 
-<!--
-**RAWAN-REZEQ/RAWAN-REZEQ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://rawan-rezeq.github.io/RAWAN-REZEQ/"><strong>Explore my portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/RAWAN-REZEQ?tab=repositories">All repositories</a>
+</p>
 
-Here are some ideas to get you started:
+I’m **Rawan Hassan Abu Rezeq**, an Intelligent Systems & Computer Engineering student at **Al-Aqsa University**. I’m learning through practical projects in web development, programming and digital logic.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+![Perfume Store, Smart Daily Tasks, Container Parser and Personal CV](assets/projects.svg)
+
+| Project | What I’m building and practicing |
+| --- | --- |
+| [Perfume Store](https://github.com/RAWAN-REZEQ/final-project) | An Arabic storefront interface with HTML and CSS. |
+| [Smart Daily Tasks](https://github.com/RAWAN-REZEQ/Assigment9_rawan) | A JavaScript interface for organizing daily tasks. |
+| [Container Parser](https://github.com/RAWAN-REZEQ/ContainerParser) | Recursive parsing of nested cargo packing strings in Kotlin. |
+| [Personal CV](https://github.com/RAWAN-REZEQ/my-cv-assignment1) | A structured HTML page presenting my studies and skills. |
+
+## Languages & tools
+
+![HTML, CSS, JavaScript, Kotlin, Java, Python, SQL and Digital Logic](assets/skills.svg)
+
+My web and Kotlin projects are available above. My university studies also cover **Java, Python, SQL and digital circuit design**.
+
+[Browse my work on GitHub ↗](https://github.com/RAWAN-REZEQ?tab=repositories)
