@@ -20,8 +20,12 @@ I’m **Rawan Hassan Abu Rezeq**, an Intelligent Systems & Computer Engineering 
 
 ## Languages & tools
 
-![HTML, CSS, JavaScript, Kotlin, Java, Python, SQL and Digital Logic](assets/skills.svg)
+![Floating technology logos for HTML, CSS, JavaScript, Kotlin, Java and Python, plus SQL and Digital Logic](assets/skills.svg)
 
 My web and Kotlin projects are available above. My university studies also cover **Java, Python, SQL and digital circuit design**.
+
+## Contribution garden
+
+[![Real contribution history with a glowing firefly and visible snapshot date](assets/garden.svg)](https://github.com/RAWAN-REZEQ#contributions)
 
 [Browse my work on GitHub ↗](https://github.com/RAWAN-REZEQ?tab=repositories)
