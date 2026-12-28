@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="198" viewBox="0 0 900 198" role="img" aria-labelledby="title desc">
+  <title id="title">Languages and tools</title>
+  <desc id="desc">HTML, CSS, JavaScript, Kotlin, Java, Python, SQL and Digital Logic.</desc>
+  <style>
+    text { font-family:'Segoe UI',Arial,sans-serif; font-weight:600; }
+    .float { animation:float 5s ease-in-out var(--delay,0s) infinite; }
+    @keyframes float { 0%,100% { transform:translateY(-3px) } 50% { transform:translateY(3px) } }
+    @media (prefers-reduced-motion:reduce) { * { animation:none !important } }
+  </style>
+  <defs><linearGradient id="tile" x2="1" y2="1"><stop stop-color="#34202e"/><stop offset="1" stop-color="#22141f"/></linearGradient></defs>
+  <rect width="900" height="198" rx="18" fill="#170f17"/>
+  <path d="M50 98H850" stroke="#69404e" stroke-dasharray="2 9"/>
+  <g fill="url(#tile)" stroke="#754453">
+    <rect x="24" y="18" width="201" height="66" rx="12"/><rect x="241" y="18" width="201" height="66" rx="12"/>
+    <rect x="458" y="18" width="201" height="66" rx="12"/><rect x="675" y="18" width="201" height="66" rx="12"/>
+    <rect x="24" y="114" width="201" height="66" rx="12"/><rect x="241" y="114" width="201" height="66" rx="12"/>
+    <rect x="458" y="114" width="201" height="66" rx="12"/><rect x="675" y="114" width="201" height="66" rx="12"/>
+  </g>
+  <g fill="#eeb1b7" font-size="27" text-anchor="middle">
+    <g class="float"><text x="124" y="61">HTML</text></g>
+    <g class="float" style="--delay:-1s"><text x="341" y="61">CSS</text></g>
+    <g class="float" style="--delay:-2s"><text x="558" y="60" font-size="24">JavaScript</text></g>
+    <g class="float" style="--delay:-3s"><text x="775" y="61">Kotlin</text></g>
+  </g>
+  <g fill="#e2bea2" font-size="27" text-anchor="middle">
+    <g class="float" style="--delay:-2s"><text x="124" y="157">Java</text></g>
+    <g class="float" style="--delay:-3s"><text x="341" y="157">Python</text></g>
+    <g class="float" style="--delay:-1s"><text x="558" y="157">SQL</text></g>
+    <g class="float"><text x="775" y="156" font-size="23">Digital Logic</text></g>
+  </g>
+</svg>

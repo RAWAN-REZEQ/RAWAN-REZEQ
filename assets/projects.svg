@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="274" viewBox="0 0 900 274" role="img" aria-labelledby="title desc">
+  <title id="title">Selected work by Rawan Abu Rezeq</title>
+  <desc id="desc">Perfume Store, Smart Daily Tasks, Container Parser and Personal CV. Project links follow the graphic.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#2b1926"/><stop offset="1" stop-color="#170f17"/></linearGradient></defs>
+  <style>
+    text { font-family:'Segoe UI',Arial,sans-serif; }
+    .name { font-family:Georgia,'Times New Roman',serif; font-size:31px; fill:#faeee6; }
+    .detail { font-size:18px; fill:#d5b8bf; }
+    .glint { animation:glint 6s ease-in-out infinite; }
+    @keyframes glint { 0%,100% {opacity:.45} 50% {opacity:1} }
+    @media (prefers-reduced-motion:reduce) { * {animation:none !important} }
+  </style>
+  <rect width="900" height="274" rx="18" fill="url(#bg)"/>
+  <path d="M450 25V249M26 137H874" stroke="#69404e"/>
+  <g transform="translate(53 67)" fill="none" stroke="#eeb1b7" stroke-width="2.5" class="glint">
+    <rect x="-14" y="-16" width="28" height="36" rx="5"/><path d="M-6 -16v-10H6v10M-6 -26H6M-9 1H9"/>
+  </g>
+  <text class="name" x="90" y="67">Perfume Store</text>
+  <text class="detail" x="91" y="98">Arabic storefront · HTML / CSS</text>
+  <g transform="translate(491 65)" fill="none" stroke="#e2bea2" stroke-width="2.5" class="glint">
+    <rect x="-12" y="-14" width="29" height="32" rx="4"/><path d="M-6 -5l4 4 8 -9M-5 9H10"/>
+  </g>
+  <text class="name" x="529" y="67">Smart Daily Tasks</text>
+  <text class="detail" x="530" y="98">Daily task organizer · JavaScript</text>
+  <g transform="translate(52 202)" fill="none" stroke="#e2bea2" stroke-width="2.5" class="glint">
+    <path d="M-7 -17H-15V17H-7M8 -17H16V17H8M-3 -8H5V8H-3Z"/>
+  </g>
+  <text class="name" x="90" y="202">Container Parser</text>
+  <text class="detail" x="91" y="233">Nested cargo strings · Kotlin</text>
+  <g transform="translate(494 201)" fill="none" stroke="#eeb1b7" stroke-width="2.5" class="glint">
+    <rect x="-14" y="-18" width="28" height="37" rx="4"/><path d="M-6 -8H6M-6 0H6M-6 8H3"/>
+  </g>
+  <text class="name" x="529" y="202">Personal CV</text>
+  <text class="detail" x="530" y="233">Structured resume webpage · HTML</text>
+</svg>

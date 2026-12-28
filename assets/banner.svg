@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+  <title id="title">Rawan Abu Rezeq — Intelligent Systems and Computer Engineering</title>
+  <desc id="desc">An editorial burgundy banner with luminous rose and copper loops. Curiosity into code.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#170f17"/><stop offset="1" stop-color="#341827"/></linearGradient>
+    <linearGradient id="rose" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#7b344c"/><stop offset=".3" stop-color="#efb8c4"/><stop offset=".53" stop-color="#fff1e4"/><stop offset=".65" stop-color="#c3778c"/><stop offset="1" stop-color="#6b2947"/></linearGradient>
+    <linearGradient id="copper"><stop stop-color="#653528"/><stop offset=".42" stop-color="#d38a64"/><stop offset=".6" stop-color="#f6d5b6"/><stop offset="1" stop-color="#914834"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#a74966" stop-opacity=".32"/><stop offset="1" stop-color="#a74966" stop-opacity="0"/></radialGradient>
+    <clipPath id="frame"><rect width="900" height="300" rx="18"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: Georgia, 'Times New Roman', serif; }
+    .sans { font-family: 'Segoe UI', Arial, sans-serif; }
+    .rose-loop { animation: sway 7s ease-in-out infinite; }
+    .copper-loop { animation: sway 9s ease-in-out -3s infinite reverse; }
+    .light { animation: trace 12s linear infinite; }
+    @keyframes sway { 0%,100% { transform: translateY(-5px) } 50% { transform: translateY(5px) } }
+    @keyframes trace { to { stroke-dashoffset:-720 } }
+    @media (prefers-reduced-motion:reduce) { * { animation:none !important } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="900" height="300" fill="url(#bg)"/>
+    <ellipse cx="708" cy="156" rx="230" ry="187" fill="url(#halo)"/>
+    <path d="M32 39H481M32 261H868" fill="none" stroke="#69404e"/>
+    <text x="32" y="78" fill="#eeb1b7" font-size="20" class="sans">Curiosity into code.</text>
+    <text x="29" y="141" fill="#faeee6" font-size="60">Rawan</text>
+    <text x="29" y="202" fill="#faeee6" font-size="60">Abu Rezeq</text>
+    <text x="33" y="237" fill="#d5b8bf" font-size="17" class="sans">Intelligent Systems &amp; Computer Engineering</text>
+    <text x="33" y="283" fill="#d5b8bf" font-size="15" class="sans">Al-Aqsa University</text>
+    <text x="866" y="283" text-anchor="end" fill="#eeb1b7" font-size="14" class="sans">@RAWAN-REZEQ</text>
+    <g transform="translate(696 147) rotate(35)">
+      <g class="copper-loop">
+        <ellipse rx="139" ry="65" fill="#ab6946" fill-opacity=".045" stroke="url(#copper)" stroke-width="10"/>
+        <ellipse rx="145" ry="70" fill="none" stroke="#edbb96" stroke-opacity=".4"/>
+      </g>
+    </g>
+    <g transform="translate(698 147) rotate(-32)">
+      <g class="rose-loop">
+        <ellipse rx="167" ry="60" fill="#c16c89" fill-opacity=".09" stroke="url(#rose)" stroke-width="16"/>
+        <ellipse rx="176" ry="69" fill="none" stroke="#a96780" stroke-width="1"/>
+        <ellipse rx="165" ry="60" fill="none" stroke="#fff1e9" stroke-width="2" stroke-dasharray="12 708" class="light"/>
+      </g>
+    </g>
+  </g>
+</svg>
